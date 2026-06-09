@@ -1,0 +1,4 @@
+.env
+.whoop.json
+data/
+.claude/
